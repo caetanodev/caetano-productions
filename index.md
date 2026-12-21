@@ -1,6 +1,6 @@
-# [NOME DO APP]
+# [Caetano Productions]
 
-O [NOME DO APP] é uma ferramenta de uso pessoal que envia e agenda vídeos no canal do YouTube do próprio desenvolvedor.
+O [Caetano Productions] é uma ferramenta de uso pessoal que envia e agenda vídeos no canal do YouTube do próprio desenvolvedor.
 
 **O que o app faz**
 - Envia vídeos para o canal autorizado, com título, descrição e tags.
@@ -9,6 +9,6 @@ O [NOME DO APP] é uma ferramenta de uso pessoal que envia e agenda vídeos no c
 
 O app não é oferecido ao público e não tem cadastro de usuários.
 
-Contato: [E-MAIL DE CONTATO]
+Contato: [caetanosrv@yahoo.com]
 
 [Política de Privacidade](privacidade.md)
