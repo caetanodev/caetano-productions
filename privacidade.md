@@ -1,8 +1,8 @@
-# Política de Privacidade do [NOME DO APP]
+# Política de Privacidade do [Caetano Productions]
 
 Última atualização: 21 de dezembro de 2026
 
-O [NOME DO APP] é uma ferramenta de uso pessoal que publica vídeos no canal do YouTube do próprio desenvolvedor, por meio dos Serviços de API do YouTube.
+O [Caetano Productions] é uma ferramenta de uso pessoal que publica vídeos no canal do YouTube do próprio desenvolvedor, por meio dos Serviços de API do YouTube.
 
 **Dados acessados**
 Com a sua autorização, o app usa duas permissões do Google:
@@ -25,4 +25,4 @@ O acesso pode ser revogado a qualquer momento em https://myaccount.google.com/pe
 - Termos de Serviço do YouTube: https://www.youtube.com/t/terms
 - Política de Privacidade do Google: https://policies.google.com/privacy
 
-Contato: [E-MAIL DE CONTATO]
+Contato: [caetanosrv@yahoo.com]
